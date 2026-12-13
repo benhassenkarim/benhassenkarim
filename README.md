@@ -6,6 +6,8 @@ I'm a Software Engineer from Tunisia 🇹🇳, passionate about building reliabl
 
 My main areas of interest are **Java backend engineering, PTC Windchill PLM customization, system integrations, and enterprise software migrations.**
 
+I’m passionate about exploring how **Artificial Intelligence** can enhance **PLM engineering**, automate workflows, and improve enterprise product development processes
+
 - 💻 Specialized in Java development and backend engineering.
 - 🏗️ Interested in PTC Windchill customization, administration, and integrations.
 - 🔄 Experienced with enterprise application development and database management.
