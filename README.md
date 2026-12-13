@@ -1,5 +1,5 @@
 - 👋😊 Hi, I’m karim benhassen a Software Engineer From Tunisia
-- 👀 I’m interested in java back-end engineering 
+- 👀 I’m interested in java back-end engineering and PLM softwares customisations, migrations as well
 - 📫 How to reach me benhassenkarim199@gmail.com
 
 <!---
